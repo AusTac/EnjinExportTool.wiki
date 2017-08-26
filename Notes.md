@@ -1,0 +1,1 @@
+- Selecting to download the large scale gallery images may take some time of fail due to a variety of scenarios including network, session or application.
